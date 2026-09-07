@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Agrishop - Login</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+
+        <div class="logo">
+            🌾 Agrishop
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="index.html#marketplace">Marketplace</a>
+            <a href="register.html">Register</a>
+        </div>
+
+    </nav>
+
+
+    <div class="auth-container">
+
+        <div class="auth-box">
+
+            <div class="auth-logo">
+                🌾
+            </div>
+
+            <h1>Welcome Back</h1>
+
+            <p class="auth-subtitle">
+                Login to your Agrishop account
+            </p>
+
+
+            <!-- USER TYPE -->
+
+            <div class="user-type">
+
+                <button
+                    type="button"
+                    class="user-type-btn active"
+                    onclick="selectUserType('buyer')"
+                    id="buyer-btn">
+
+                    🛒 Buyer
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="user-type-btn"
+                    onclick="selectUserType('seller')"
+                    id="seller-btn">
+
+                    👨‍🌾 Seller
+
+                </button>
+
+            </div>
+
+
+            <form id="login-form">
+
+                <input
+                    type="hidden"
+                    id="login-user-type"
+                    value="buyer"
+                >
+
+
+                <div class="auth-group">
+
+                    <label>
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="login-phone"
+                        placeholder="Enter 10-digit phone number"
+                        maxlength="10"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="auth-group">
+
+                    <label>
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        id="login-password"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="forgot-password">
+
+                    <a href="forgot-password.html">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="auth-button">
+
+                    Login
+
+                </button>
+
+            </form>
+
+
+            <div class="auth-divider">
+                Don't have an account?
+            </div>
+
+
+            <a
+                href="register.html"
+                class="register-link">
+
+                Create New Account
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+
+        <h3>🌾 Agrishop</h3>
+
+        <p>
+            Connecting Farmers Directly With Buyers
+        </p>
+
+        <p>
+            © 2026 Agrishop
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
